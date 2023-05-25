@@ -58,3 +58,41 @@
 ### * When hovering over a user's comment, if the user owns that comment, there should be a button on the right side with the text "Update" which modifies the comment into a text input area that includes the previous value as a placeholder and can be changed into a different comment after pressing the "Update" button
 ### * When the user's comment is updated, the comment should be modified without requiring a refresh and the text input area disappears
 
+## Delete
+
+### * Only the owner of the comment and the owner of the song is authorized to delete comment
+### * When hovering over a user's comment, if the user owns that comment, there should be a button next to the update button with the text "Delete" which opens a conformational modal popup with the title "Delete Message?" and two buttons with the texts "Yes" and "No"
+
+# 3. Playlists
+
+## Create
+
+### * Under the comments text area in the song detail page, there should be a "Add to Playlist" button that when pressed, opens a popup modal with the header "Create a New Playlist" with a caption of "Playlist Title" and a input area and a save button below it if the user does not have a playlist yet
+### * Pressing anywhere outside the popup modal will close it and refresh any written text inputs back to default
+### * After pressing the save button, the playlist should have the new song added to it, should appear in the user page and should be in the database
+
+## Update
+
+### * Under the comments text area in the song detail page, there should be a "Add to Playlist" button when pressed, should show a list of playlists that the user can press to add their song to that particular playlist
+### * Pressing anywhere outside the popup modal will close it and refresh any written text inputs back to default
+### * After pressing the save button, the playlist should have the new song added to it, should appear in the user page and should be in the database
+
+## Delete
+
+### * In the User Page, under the tab "Playlists" a user should be able to view their list of playlists with a picture of the first song in the playlist, a play button, the user name, the name of the playlist, and a waveform below the username and the playlist name
+### * Below the waveform, there should be a list of the first 3 songs in that playlist with the song name and below the list there should be a like button, an update button and a delete button
+
+# 4. Likes
+
+## Create
+
+### * When the like button is pressed, it should change into an orange outlined button with the text "Liked" and should incrementally increase the likes counter by 1
+
+## Read
+
+### * In the song detail page, there should be a Like button below the comment text area 
+### * There should be a section on the right side of the comments text area that should show the total amount of likes for that song
+
+## Delete
+
+### * When pressing the button with the text "Liked" it should revert back to a button with the text "Like" and the counter for likes should decrease by 1
