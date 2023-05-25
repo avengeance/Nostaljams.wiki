@@ -1,14 +1,18 @@
 # Full CRUD
 
 ## 1. Song CRUD
-### * Users can play/read songs.
-### * Users can upload/create a new song.
-### * Users can update and delete songs.
+###  * Users will be able to create songs.
+###  * Users will be able to read songs.
+###  * Users will be able to update songs.
+###  * Users will be able to delete songs.
+
 
 ## 2. Comments CRUD
 ###  * Users will be able to create comments.
 ###  * Users will be able to read comments.
+###  * Users will be able to update comments.
 ###  * Users will be able to delete comments.
+
 
 # Partial CRUD
 
