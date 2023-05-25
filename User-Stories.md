@@ -35,3 +35,26 @@
 
 ### * Clicking "Delete Song" in the Tracks page (Under user dropdown) will open a confirmation modal popup that should contain a title: "Confirm Delete", with a message: "Are you sure you want to delete this song?" and a button with the text "Yes" and another button "No".
 ### * After a song is deleted, it should be removed from the song list and also from the playlist if it was included in a playlist. No refresh should be needed.
+
+
+# 2. Comments
+
+## Create
+
+### * When clicking on the waveform opens up a text field to 'Write a comment'
+### * The comment box should have a placeholder text of "Write a Comment" and on the left-side of the comment section, there should be a visible avatar for your user profile picture
+### * An authenticated user is required for a successful response; if user is logged in, they should be able to post a comment in the comment box and if the user is NOT logged in, the login modal popup should show
+### * Clicking the enter button on your keyboard submits the comment and clicking outside of the comment retains the text inputted by the user and only resets when the page is refreshed
+### * Experimental: typing "rick roll" starts up the rick roll audio
+
+## Read
+
+### * On the right side of the artist section, there should be a list of comments that has comments made by other users in chronological order with newer comments at the top-most part by default
+### * For the comment section, there should be a button that has a dropdown with Sorted By: Newest, Oldest and by Track Time. Each dropdown should modify the comments section accordingly
+### * The comments section in the song page should show a picture for the user, at a certain time in the track with the comment right below the track time and user name and also the time in which the comment was made on the right side of the comment
+
+## Update
+
+### * When hovering over a user's comment, if the user owns that comment, there should be a button on the right side with the text "Update" which modifies the comment into a text input area that includes the previous value as a placeholder and can be changed into a different comment after pressing the "Update" button
+### * When the user's comment is updated, the comment should be modified without requiring a refresh and the text input area disappears
+
