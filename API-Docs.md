@@ -550,6 +550,7 @@ Deletes an existing Song
 
     ```json
     {
+      "id": 1
       "message": "Successfully deleted",
       "statusCode": 200
     }
@@ -750,6 +751,7 @@ Deletes an existing Comment
 
     ```json
     {
+      "id": 1
       "message": "Successfully deleted",
       "statusCode": 200
     }
@@ -1073,6 +1075,7 @@ Deletes an existing Playlist
 
     ```json
     {
+      "id" : 1
       "message": "Successfully deleted",
       "statusCode": 200
     }
@@ -1233,6 +1236,7 @@ Deletes an existing Like for a specific song ID.
   - Body:
     ```json
     {
+      "id": 1
       "message": "Successfully deleted",
       "statusCode": 200
     }
