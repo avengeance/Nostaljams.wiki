@@ -41,11 +41,33 @@
 
 ## Create
 
+### * While being in the User Playlist page, there should be a button with the text "Make a Playlist" that opens a modal that allows a user to input information for their new playlist
+### * The modal should have a text of "Create Playlist" with a name field, a description field, a Select Song dropdown where the user can look at all the songs in the database, and a create and cancel button
+### * After pressing the create button, the playlist should be created without the need of a refresh and displays on the user playlist page
+
 ## Read
+
+### * In the User Page, pressing the playlists button navigates the user to a user playlist page that contains all the user's playlist
+### * The user playlist page should have the user's profile picture still present, with their first name and their username. there should also be a button with the text "Make a Playlist" below it
+### * if the user has no playlists present, there should be a text saying "You haven't created any playlists yet!"
+### * If a user does have playlist the text mentioned above should not be present but the make a playlist button still persists
+### * The Playlist box should have the playlist name, with the image of the top-most song in that playlist, the song name and the artist of that song with 2 other songs that are smaller visually next to it
+### * Pressing the song image should navigate a user back to the song's detail page
+### * The rest of the songs should not be visible even if there are more than three songs in the playlist
+### * There should be an update playlist and a delete button inside the playlist box
 
 ## Update
 
+### * Pressing the update playlist button inside the playlist box should open a modal with the text Edit Playlist, a name field, a description field, an update and cancel button, a select songs with a list of all the songs, and a browse songs in playlist that shows all the songs in the playlist with a delete button below each song to allow a user to delete a song
+### * After pressing the update button, the playlist should have the new song added to it, should appear in the user page and should be in the database
+### * Pressing the cancel button closes the modal
+
 ## Delete
+
+### * In each playlist box, there should be a delete button inside that allows a user to open a modal with the confirmation message "are you sure you want to delete this playlist?" with a yes and no button
+### * Pressing the cancel button closes the modal and the playlist is not deleted
+### * Pressing the yes button deletes the playlist and no refresh should be necessary to see the changes
+### * After a playlist is deleted, it should be removed from the playlist tab and no refresh should be necessary
 
 # 3. Comments
 
