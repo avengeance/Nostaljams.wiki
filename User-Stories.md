@@ -73,7 +73,6 @@
 
 ## Create
 
-
 ### * There should be an add comment button that opens up a modal that allows a user to submit their text as a comment and a submit button
 ### * After pressing the submit button, the user should be navigated back to the song details page with the newly created comment without the need to refresh
 ### * Exiting out of the modal should reset the text back to its text placeholder and have no pre-existing comment
@@ -96,8 +95,19 @@ comment or to exit the modal
 
 ## Create
 
+### * When the like button is pressed, the likes counter should be visible and be increased by one.
 
 ## Read
 
+### * In the song detail page, there should be a Like button inside the song information area
+### * The total amount of likes should be next to the like button
+### * In the user song page, there should be a visible like counter with red text showing the number of likes for that song
 
 ## Delete
+
+### * When pressing the likes button after adding a like, it should be a thumbs down image
+### * After pressing the thumbs down button, the likes counter should decrease by one
+
+## Required Song Player
+
+### * On the bottom of every page, there should be a progress bar for the song
