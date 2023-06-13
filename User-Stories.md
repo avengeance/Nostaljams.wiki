@@ -83,7 +83,7 @@
 ### * After pressing the submit button, the user should be navigated back to the song details page with the newly created comment without the need to refresh
 ### * Exiting out of the modal should reset the text back to its text placeholder and have no pre-existing comment
 
-## View
+## Read
 
 ### * On the song detail page, there should be a section below the song information that allows a user to view and create/edit comments
 ### * The user should be able to see their own comments with a delete comment below their comment if they wish to delete it
