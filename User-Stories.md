@@ -15,8 +15,7 @@
 ### *	The submit button have a text of "Upload your Song!"
 ### *	Validation messages must show at the top of the form or under each field with an error if the user tries to submit an incomplete form.
 ### *	When a song is successfully created, the user should be automatically navigated to the new song's detail page
-### *	Navigating away and back to the create song form form resets any errors and clears all data entered, so it displays in the default state 
-        (no errors, empty inputs, button disabled).
+### *	Navigating away and back to the create song form form resets any errors and clears all data entered, so it displays in the default state (no errors, empty inputs, button disabled).
 
 ## Read
 
