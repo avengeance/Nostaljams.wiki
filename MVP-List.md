@@ -6,25 +6,23 @@
 ###  * Users will be able to update songs.
 ###  * Users will be able to delete songs.
 
+## 3. Playlists
+### * Users will be able to create playlists
+### * Users will be able to view playlists
+### * Users will be able to update playlists
+### * Users will be able to delete playlists
+
+# Partial CRUD
 
 ## 2. Comments CRUD
 ###  * Users will be able to create comments.
 ###  * Users will be able to read comments.
-###  * Users will be able to update comments.
 ###  * Users will be able to delete comments.
 
-
-# Partial CRUD
-
-## 3. Playlists
-### * Users will be able to play and read playlists
-### * Users will be able to create and read playlists
-### * Users will be able to update and delete playlists
-
 ## 4. Likes
-### * Users will be able to "Like" songs and playlists
-### * Users and non users will be able to view likes
-### * Users will be able to delete likes from playlists and songs
+### * Users will be able to create likes for songs
+### * Users and non users will be able to view likes for songs
+### * Users will be able to delete likes from songs
 
 # Required Features
 
