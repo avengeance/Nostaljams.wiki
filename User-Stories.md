@@ -9,7 +9,6 @@
 
 ## Create
 
- ## Feature: Create a new Song
 ### *	A logged out user cannot see the create song page unless they are signed in
 ### *	An authenticated user is required for a successful response
 ### *	After a user is logged in, a link with the text "Create Song" should be next to the user profile button in the navigation bar
