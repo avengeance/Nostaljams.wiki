@@ -73,9 +73,24 @@
 
 ## Create
 
+
+### * There should be an add comment button that opens up a modal that allows a user to submit their text as a comment and a submit button
+### * After pressing the submit button, the user should be navigated back to the song details page with the newly created comment without the need to refresh
+### * Exiting out of the modal should reset the text back to its text placeholder and have no pre-existing comment
+
 ## View
 
+### * On the song detail page, there should be a section below the song information that allows a user to view and create/edit comments
+### * The user should be able to see their own comments with a delete comment below their comment if they wish to delete it
+### * An authenticated user is required to see the add a comment button
+
 ## Delete
+
+### * Only the owner of the comment and the owner of the song is authorized to delete comment
+### * Below a comment, if a user owns that comment there should be a delete comment button that opens up a confirmation modal
+### * The modal should have a text of "Are you sure you want to delete this comment?" with a Yes or No button that allows a user to either delete the 
+comment or to exit the modal
+### * After deleting the comment, the user should be able to see changes in the song comments section without the need for a refresh
 
 # 4. Likes
 
