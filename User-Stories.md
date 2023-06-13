@@ -1,3 +1,9 @@
+#0. App Header
+
+### * On every page of the site, the home button is on the top left of the page
+### * On every page of the site, the browser tab shows the app name and fav icon
+### * On every page, clicking the home link returns the user to the home page
+
 # 1. Songs
 
 ## Create
