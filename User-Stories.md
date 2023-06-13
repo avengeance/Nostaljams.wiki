@@ -27,7 +27,9 @@
 
 ## Update
 
-### *
+### * Clicking "Edit Song" in the User Songs page (Under user dropdown) will navigate user to a update song form which is essentially our create a new song form but pre-populated with values stored from the database with the headers in the update form modified to "Edit your Song", etc.
+### * When the update form submission is successful, user is navigated back to the updated song's detail page
+### * The updated song's detail page should display the updated information and no refresh is needed.
 
 ## Delete
 
