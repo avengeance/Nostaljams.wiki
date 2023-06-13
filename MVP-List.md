@@ -8,7 +8,7 @@
 
 ## 3. Playlists
 ### * Users will be able to create playlists
-### * Users will be able to view playlists
+### * Users will be able to read playlists
 ### * Users will be able to update playlists
 ### * Users will be able to delete playlists
 
@@ -21,7 +21,7 @@
 
 ## 4. Likes
 ### * Users will be able to create likes for songs
-### * Users and non users will be able to view likes for songs
+### * Users and non users will be able to read likes for songs
 ### * Users will be able to delete likes from songs
 
 # Required Features
