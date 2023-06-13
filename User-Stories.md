@@ -1,5 +1,6 @@
-# 0. App Header
+# 0. App Header and  Song Player
 
+### * On the bottom of every page, there should be a progress bar for the song
 ### * On every page of the site, the home button is on the top left of the page
 ### * On every page of the site, the browser tab shows the app name and fav icon
 ### * On every page, clicking the home link returns the user to the home page
@@ -114,6 +115,4 @@ comment or to exit the modal
 ### * When pressing the likes button after adding a like, it should be a thumbs down image
 ### * After pressing the thumbs down button, the likes counter should decrease by one
 
-## Required Song Player
 
-### * On the bottom of every page, there should be a progress bar for the song
