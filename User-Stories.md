@@ -9,7 +9,7 @@
 
 ## Create
 
-### *	A logged out user cannot see the create song page unless they are signed in
+### *	A logged out user cannot see the create song button unless they are signed in
 ### *	An authenticated user is required for a successful response
 ### *	After a user is logged in, a link with the text "Create Song" should be next to the user profile button in the navigation bar
 ### *	After clicking the "Create Song" button, the user should be navigated to a blank form to gather data for a new song
