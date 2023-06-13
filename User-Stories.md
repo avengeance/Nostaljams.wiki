@@ -33,7 +33,8 @@
 
 ## Delete
 
-### *
+### * Clicking "Delete Song" in the Tracks page (Under user dropdown) will open a confirmation modal popup that should contain a title: "Confirm Delete", with a message: "Are you sure you want to delete this song?" and a button with the text "Yes" and another button "No".
+### * After a song is deleted, it should be removed from the song list and also from the playlist if it was included in a playlist. No refresh should be needed.
 
 
 # 2. Playlists
