@@ -10,8 +10,7 @@
 ### *	On the new song form, there should be a title at the top with the text "Upload your Song!"
 ### *	The first section with the heading of "What is the name of your song?" with a text input with the placeholder of "Please provide a name for 
 ### *   your song" and also a text input for uploading a song image with a placeholder of "Please provide an image"
-### *	The second section should have a heading of "Genre", "Description" and "Artists" each with their own text inputs and placeholders with the 
-text "Please provide ___ "
+### *	The second section should have a heading of "Genre", "Description" and "Artists" each with their own text inputs and placeholders with the text "Please provide ___ "
 ### *	The last section should have a heading of "Upload your audio file below!" with a button that allows a user to upload an audio file
 ### *	The submit button have a text of "Upload your Song!"
 ### *	Validation messages must show at the top of the form or under each field with an error if the user tries to submit an incomplete form.
