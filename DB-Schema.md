@@ -1,1 +1,1 @@
-![image](https://github.com/avengeance/soundcloudClone/assets/35019040/dd2ea4ea-265d-4ddc-8c37-dded0878f082)
+![image](![image](https://github.com/avengeance/soundcloudClone/assets/35019040/511ce788-d267-4e3c-aaf9-185439df2b48))
