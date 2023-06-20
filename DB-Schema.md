@@ -1,1 +1,1 @@
-![image](![image](https://dbdiagram.io/d/648a8521722eb77494fd19e3))
+[Capstone.pdf](https://github.com/avengeance/soundcloudClone/files/11795419/Capstone.pdf)
